@@ -8,7 +8,7 @@ The objective is to transform 2,500+ raw enterprise transaction records into boa
 ---
 
 ## 📈 Dashboard Preview
-![Executive Dashboard Preview](dashboard-preview.png)
+![Executive Dashboard Preview](image%20(3).png)
 
 ---
 
