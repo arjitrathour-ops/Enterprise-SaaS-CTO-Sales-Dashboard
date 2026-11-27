@@ -1,4 +1,4 @@
- # 🚀 Enterprise SaaS & AI Revenue Intelligence Dashboard (CTO Executive View)
+# 🚀 Enterprise SaaS & AI Revenue Intelligence Dashboard (CTO Executive View)
 
 ## 📌 Project Overview
 An executive-grade **B2B SaaS & AI Revenue Intelligence Dashboard** engineered in Microsoft Excel. Built from a **Chief Technology Officer (CTO)** and technical leadership perspective, this model bridges top-line revenue growth (**ARR**) with unit economics (**Gross Margin %**, **Cloud Infrastructure Efficiency**), product adoption (**Active Seats**), and engineering reliability (**Platform SLA & CSAT**).
